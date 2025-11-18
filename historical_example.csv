@@ -1,0 +1,7 @@
+date,sport,player,team,opponent,home,prop_type,line,player_avg_last5,player_std_last5,minutes_avg_last5,opp_def_rank,opp_pace,rest_days,american_odds,implied_prob,outcome,hit
+2025-01-10,NBA,Player A,MIL,CHI,1,points,24.5,26.1,3.5,34.2,25,101.5,2,-115,0.535,28,1
+2025-01-08,NBA,Player A,MIL,BOS,1,points,23.5,24.8,4.1,33.8,8,98.2,1,-110,0.524,22,0
+2025-01-05,NBA,Player B,CHI,MIL,0,rebounds,8.5,9.3,2.0,31.0,18,100.8,2,+120,0.455,11,1
+2025-01-03,NBA,Player B,CHI,NYK,0,rebounds,9.5,8.7,2.5,30.5,5,96.9,1,+105,0.488,7,0
+2024-12-20,NFL,Player C,GB,CHI,1,passing_yards,245.5,252.3,35.0,0,20,63.5,7,-120,0.545,275,1
+2024-12-13,NFL,Player C,GB,MIN,0,passing_yards,255.5,248.0,40.0,0,10,61.2,6,-105,0.512,230,0
